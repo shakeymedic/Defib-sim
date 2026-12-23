@@ -3,10 +3,10 @@
 .instructor-window .main-header { margin-bottom: 15px; }
 .ic-connection { text-align: right; color: #bdc3c7; font-size: 13px; }
 .ic-code strong { font-family: 'Share Tech Mono', monospace; font-size: 20px; letter-spacing: 3px; color: #ecf0f1; }
-.ic-status { margin-top: 6px; display: inline-block; padding: 4px 10px; border-radius: 12px; background: #7f8c8d; color: white; font-weight: bold; font-size: 12px; }
+.ic-status { margin-top: 6px; display: inline-block; padding: 4px 10px; border-radius: 12px; background: #7f8c8d; color: #0f172a; font-weight: bold; font-size: 12px; }
 .ic-status.ok { background: #27ae60; }
 .ic-status.waiting { background: #f39c12; }
-.ic-status.lost { background: #c0392b; }
+.ic-status.lost { background: #c0392b; color: #fff; }
 
 .ic-join { max-width: 560px; margin: 30px auto; background: #2c3e50; border-radius: 10px; padding: 25px; color: #ecf0f1; }
 .ic-join h2 { font-size: 20px; margin-bottom: 10px; }
